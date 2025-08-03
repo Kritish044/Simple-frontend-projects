@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    margin: 50px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: rgb(177, 174, 174);
+}
+h2{
+    font-size: 32px;
+}
+.text-container{
+    padding: 30px;
+    border: none;
+}
+
+#plain-text{
+    width: 400px;
+    height: 250px;
+}
+
+.invalid{
+    color: red;
+    border: 2px solid red;
+}
